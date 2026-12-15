@@ -2,16 +2,18 @@
 
 # `darkluvlulu`
 
-### Software Engineer · Security Researcher · Builder
+### Independent Software Engineer · Security Researcher · Founder
 
-*Building things with purpose. Breaking things to understand them.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-darkluvlulu-181825?style=for-the-badge&logo=github&logoColor=C8A9F4)](https://github.com/darkluvslulu)
-[![X](https://img.shields.io/badge/X-Follow-181825?style=for-the-badge&logo=x&logoColor=C8A9F4)](https://x.com/darkluvslulu)
+*Building software. Understanding systems. Engineering security.*
 
 <br/>
 
-`INDEPENDENTLY BUILT` · `ENGINEERING` · `SECURITY` · `OPEN SOURCE`
+[![GitHub](https://img.shields.io/badge/GitHub-darkluvlulu-181825?style=for-the-badge&logo=github&logoColor=C8A9F4)](https://github.com/darkluvslulu)
+[![X](https://img.shields.io/badge/X-@darkluvlulu-181825?style=for-the-badge&logo=x&logoColor=C8A9F4)](https://x.com/darkluvslulu)
+
+<br/>
+
+`INDEPENDENT DEVELOPMENT` · `CYBERSECURITY` · `SYSTEMS ENGINEERING` · `OPEN SOURCE`
 
 </div>
 
@@ -19,47 +21,87 @@
 
 ## ✦ About
 
-I'm an independent developer with a background in offensive security, software development and digital media.
+I'm an independent software developer focused on building reliable, thoughtfully engineered software and exploring the security of complex systems.
 
-I enjoy building software, exploring complex systems, solving difficult problems and turning ideas into real products.
+My interests span application architecture, endpoint security, offensive security research, performance engineering and developer tooling.
 
-- Currently building **TEMPO**
-- Interested in software architecture, application security and performance engineering
-- Experienced in offensive security and vulnerability research
-- Independent, self-taught and constantly learning
+I believe good engineering goes beyond making something work. It means understanding how it works, anticipating how it can fail and building systems that remain reliable under pressure.
 
----
+Currently developing independent software projects across productivity and cybersecurity.
 
-## 🚀 Featured Project
-
-<div align="center">
-
-### TEMPO
-
-**A modern desktop calendar, designed with simplicity and precision.**
-
-A beautifully designed calendar experience built with .NET, C# and Avalonia.
-
-[![TEMPO Repository](https://img.shields.io/badge/Explore-TEMPO-C8A9F4?style=for-the-badge&logo=github&logoColor=181825)](https://github.com/darkluvslulu/TEMPO)
-
-</div>
-
-**The technology behind TEMPO**
-
-`C#` ` .NET 10` `Avalonia UI` `SQLite` `NodaTime` `MVVM`
+- Building **LUAV** — an independent Windows antivirus and endpoint security platform.
+- Building **TEMPO** — a modern desktop calendar focused on precision, performance and reliability.
+- Exploring application security, vulnerability research and defensive engineering.
+- Interested in systems architecture, automation and performance optimisation.
 
 ---
 
-## 🛠️ Technologies & Interests
+## 🚀 Projects
 
-| Area | Focus |
+### 01 — LUAV
+
+**Independent Antivirus & Endpoint Security Platform**
+
+An independently developed Windows security platform focused on endpoint protection, threat detection, security research and system integrity.
+
+LUAV is being developed with an emphasis on security-first architecture, transparent engineering and responsible threat detection.
+
+**Core areas of development:**
+- Windows endpoint security architecture.
+- Threat detection and behavioural analysis.
+- Security telemetry and system monitoring.
+- Detection engineering and threat research.
+- Reliability, resilience and performance.
+- Open-source development and community collaboration.
+
+`C#` ` .NET` `Windows` `Endpoint Security` `Threat Detection` `Security Engineering`
+
+[Explore LUAV →](https://github.com/darkluvslulu/LUAV)
+
+---
+
+### 02 — TEMPO
+
+**A Modern Desktop Calendar**
+
+A standalone desktop calendar designed around simplicity, precision and performance.
+
+Built with modern .NET technologies, TEMPO focuses on dependable date and time handling, persistent data integrity, responsive interactions and a carefully considered user experience.
+
+**Engineering priorities:**
+- Reliable calendar and date navigation.
+- Time-zone correctness with NodaTime.
+- SQLite persistence and database integrity.
+- Clean architecture and maintainability.
+- Automated testing and dependency security.
+
+`C#` `.NET 10` `Avalonia UI` `SQLite` `NodaTime` `MVVM`
+
+[Explore TEMPO →](https://github.com/darkluvslulu/TEMPO)
+
+---
+
+## 🛠️ Engineering Focus
+
+| Domain | Technologies & Interests |
 |---|---|
-| Development | C#, .NET, application architecture |
-| Desktop | Avalonia UI, MVVM |
-| Data | SQLite, persistence, integrity |
-| Security | Offensive security, vulnerability research |
-| Systems | Performance, reliability, automation |
-| Tools | Git, GitHub, PowerShell |
+| Software Engineering | C#, .NET, application architecture |
+| Cybersecurity | Endpoint security, threat detection, vulnerability research |
+| Windows Development | Windows internals, system APIs, PowerShell |
+| Desktop Applications | Avalonia UI, MVVM |
+| Data Engineering | SQLite, persistence, data integrity |
+| Systems Engineering | Performance, reliability, diagnostics |
+| Development Tools | Git, GitHub, automation, CI/CD |
+
+---
+
+## 🧠 Engineering Philosophy
+
+- **Security by design.** Security should be considered from the beginning, not bolted on afterwards.
+- **Understand before building.** Good engineering starts with understanding the underlying system.
+- **Performance matters.** Efficient software is a product of deliberate architecture.
+- **Reliability over shortcuts.** Correctness, maintainability and testing matter.
+- **Open knowledge.** Share useful work, document decisions and contribute to the developer community.
 
 ---
 
@@ -79,14 +121,14 @@ A beautifully designed calendar experience built with .NET, C# and Avalonia.
 
 ---
 
-## 🌐 Find Me
+## 🌐 Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-darkluvslulu-C8A9F4?style=flat-square&logo=github)](https://github.com/darkluvslulu)
-[![X](https://img.shields.io/badge/X-@darkluvslulu-C8A9F4?style=flat-square&logo=x)](https://x.com/darkluvslulu)
+[![GitHub](https://img.shields.io/badge/GitHub-darkluvlulu-C8A9F4?style=flat-square&logo=github)](https://github.com/darkluvslulu)
+[![X](https://img.shields.io/badge/X-@darkluvlulu-C8A9F4?style=flat-square&logo=x)](https://x.com/darkluvslulu)
 
-<br/>
+<br/><br/>
 
 *Somewhere between curiosity and creation.*
 
