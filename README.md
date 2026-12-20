@@ -1,22 +1,54 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0B0E&height=190&section=header&text=ROZE%20GROUP&fontSize=48&fontColor=E9DDE5&fontAlignY=43&desc=A%20DIFFERENT%20WAY%20FORWARD.&descSize=12&descAlignY=68&descColor=C28D9E" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=100D10&height=220&section=header&text=ROZE&fontSize=76&fontColor=E8DCE2&fontAlignY=42&desc=GROUP%20%C2%B7%20INDEPENDENT%20VENTURES&descSize=11&descColor=C28D9E&descAlignY=66" width="100%" />
 
 <br/>
 
-<sub>FOUNDER &nbsp; / &nbsp; INDEPENDENT ENGINEERING &nbsp; / &nbsp; TECHNOLOGY</sub>
+<sub>FOUNDER &nbsp; / &nbsp; SOFTWARE ENGINEERING &nbsp; / &nbsp; TECHNOLOGY</sub>
+
+<br/><br/>
 
 # darkluvslulu
 
-Founder of ROZE Group. Building independent ventures across software, security and technology.
+**Founder of ROZE Group.**
+
+Building independent ventures across software, security and technology.
 
 <br/>
 
-[**ROZE GROUP**](https://darkluvslulu.github.io) &nbsp; / &nbsp; [**GITHUB**](https://github.com/darkluvslulu) &nbsp; / &nbsp; [**X**](https://x.com/darkluvslulu)
+[WEBSITE ↗](https://darkluvslulu.github.io) &nbsp;&nbsp; [GITHUB ↗](https://github.com/darkluvslulu) &nbsp;&nbsp; [X ↗](https://x.com/darkluvslulu)
 
 <br/>
 
-<sub>INDEPENDENTLY CONCEIVED. PURPOSEFULLY ENGINEERED.</sub>
+<sub>INDEPENDENT THINKING. DELIBERATE ENGINEERING. LONG-TERM VISION.</sub>
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<sub>THE GROUP &nbsp; / &nbsp; 001</sub>
+
+# An independent direction.
+
+</div>
+
+**ROZE Group** is an independent venture established to create, develop and pursue opportunities across technology.
+
+Its portfolio brings together distinct projects with a shared commitment to thoughtful engineering, considered design and purposeful development.
+
+The ambition is not to build for the sake of building. It is to identify opportunities, develop meaningful products and establish foundations for what comes next.
+
+*One identity. Multiple directions. A different way forward.*
+
+<br/>
+
+<div align="center">
+
+[DISCOVER ROZE GROUP](https://darkluvslulu.github.io)
 
 </div>
 
@@ -24,55 +56,29 @@ Founder of ROZE Group. Building independent ventures across software, security a
 
 <div align="center">
 
-<sub>01 &nbsp; — &nbsp; THE ORGANISATION</sub>
+<sub>THE FOUNDER &nbsp; / &nbsp; 002</sub>
 
-# ROZE GROUP
+# Behind the development.
 
 </div>
 
-ROZE Group is an independent organisation established to develop, build and pursue ventures across technology and software.
+I'm an independent software engineer and security researcher with a focus on building software, understanding complex systems and exploring the technologies that underpin them.
 
-Its foundation is rooted in independent thinking, considered engineering and a long-term approach to creating products.
+My work spans application development, Windows engineering, cybersecurity, systems architecture and performance optimisation.
 
-Rather than operating within a single discipline, ROZE Group provides an overarching identity for projects with distinct purposes, capabilities and directions.
+I approach development with a particular interest in how things work beneath the surface — from low-level system behaviour to the architecture and experience of complete products.
 
-**The objective is simple: build things worth building.**
-
-[Discover ROZE Group ↗](https://darkluvslulu.github.io)
+Currently focused on developing ROZE Group's portfolio and expanding its technical foundations.
 
 ---
 
 <div align="center">
 
-<sub>02 &nbsp; — &nbsp; THE FOUNDER</sub>
+<sub>THE PORTFOLIO &nbsp; / &nbsp; 003</sub>
 
-# Behind the work.
+# Ventures & projects.
 
-</div>
-
-I'm an independent software engineer and security researcher working across application development, Windows systems, cybersecurity and software architecture.
-
-My interests extend from understanding low-level system behaviour to designing complete software products.
-
-I approach development from an engineering perspective: understand the underlying problem, establish sound architecture, validate assumptions and build with reliability in mind.
-
-**Current areas of work**
-
-- Software architecture and application development.
-- Windows internals and endpoint security.
-- Threat detection and defensive security research.
-- Performance engineering and system reliability.
-- Independent product development.
-
----
-
-<div align="center">
-
-<sub>03 &nbsp; — &nbsp; THE PORTFOLIO</sub>
-
-# Selected ventures.
-
-Distinct projects. Independent objectives. One overarching direction.
+*Different problems. Distinct products. Shared engineering standards.*
 
 </div>
 
@@ -80,56 +86,66 @@ Distinct projects. Independent objectives. One overarching direction.
 <tr>
 <td width="50%" valign="top">
 
-### 01 / LUAV
+<img src="https://img.shields.io/badge/ROZE%20GROUP-01-C28D9E?style=flat-square&labelColor=100D10" />
 
-**SECURITY SYSTEMS**
+### LUAV
+
+**Security & Systems**
 
 An independently developed Windows antivirus and endpoint security platform.
 
-Focused on threat detection, system telemetry, behavioural analysis, security architecture and system integrity.
+Designed around endpoint protection, threat detection, behavioural analysis and system integrity.
+
+The objective is to engineer a capable, dependable security platform with security-first architecture and responsible detection practices.
 
 <br/>
 
-`WINDOWS` `C#` `.NET`
+<sub>WINDOWS / CYBERSECURITY / ENDPOINT PROTECTION</sub>
 
-<br/>
+<br/><br/>
 
-[VIEW PROJECT ↗](https://github.com/darkluvslulu/LUAV)
+[VIEW REPOSITORY ↗](https://github.com/darkluvslulu/LUAV)
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / TEMPO
+<img src="https://img.shields.io/badge/ROZE%20GROUP-02-C28D9E?style=flat-square&labelColor=100D10" />
 
-**SOFTWARE & PRODUCTIVITY**
+### TEMPO
 
-A modern desktop calendar engineered around precision, reliability and considered user experience.
+**Software & Productivity**
 
-Focused on time-zone correctness, persistent data integrity, responsive interfaces and maintainable architecture.
+A modern desktop calendar focused on precision, performance and a considered user experience.
+
+Built around dependable date and time handling, persistent data integrity and responsive interactions.
+
+An exploration of what everyday productivity software can become when reliability and design receive equal attention.
 
 <br/>
 
-`C#` `.NET 10` `AVALONIA`
+<sub>DESKTOP / .NET / PRODUCTIVITY</sub>
 
-<br/>
+<br/><br/>
 
-[VIEW PROJECT ↗](https://github.com/darkluvslulu/TEMPO)
+[VIEW REPOSITORY ↗](https://github.com/darkluvslulu/TEMPO)
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
 <br/>
 
-<sub>THE NEXT CHAPTER</sub>
+<div align="center">
 
-### Future ventures
+<sub>BEYOND THE CURRENT PORTFOLIO</sub>
 
-ROZE Group is not limited to its current portfolio.
+### What's next?
 
-New opportunities, products and areas of development will form part of its evolution.
+ROZE Group is an evolving venture.
+
+Its future portfolio is open to new opportunities across software, technology, digital products and infrastructure.
+
+The current projects are a beginning, not a boundary.
 
 </div>
 
@@ -137,75 +153,59 @@ New opportunities, products and areas of development will form part of its evolu
 
 <div align="center">
 
-<sub>04 &nbsp; — &nbsp; ENGINEERING</sub>
+<sub>TECHNICAL CAPABILITIES &nbsp; / &nbsp; 004</sub>
 
-# Technical disciplines.
+# Engineering disciplines.
 
 </div>
 
-| AREA | SPECIALISATION |
+| DISCIPLINE | TECHNOLOGIES |
 |:---|:---|
-| Application Engineering | C#, .NET, application architecture |
-| Cybersecurity | Endpoint protection, detection engineering |
-| Windows Systems | Windows APIs, internals, PowerShell |
+| Software Development | C#, .NET, application architecture |
+| Cybersecurity | Endpoint security, threat detection, research |
+| Windows Engineering | Windows APIs, system internals, PowerShell |
 | Desktop Development | Avalonia UI, MVVM |
 | Data & Persistence | SQLite, NodaTime, data integrity |
-| Engineering Operations | Git, GitHub, CI/CD, automation |
-| Quality Engineering | Testing, diagnostics, reliability |
+| Development Operations | Git, GitHub, CI/CD, automation |
+| Quality & Performance | Testing, diagnostics, optimisation |
 
----
+<br/>
 
 <div align="center">
 
-<sub>05 &nbsp; — &nbsp; ENGINEERING STANDARDS</sub>
+<sub>ENGINEERING APPROACH &nbsp; / &nbsp; 005</sub>
 
-# How I approach engineering.
-
-<br/>
+# Standards over shortcuts.
 
 </div>
 
-**01 — Architecture before acceleration**
+**Architecture.** Systems should be designed with a clear understanding of their purpose, dependencies and limitations.
 
-A system should be understood before it is optimised. Strong foundations matter.
+**Security.** Responsibility, verification and accountability are fundamental to engineering secure products.
 
-**02 — Security is a responsibility**
+**Reliability.** Correctness and consistency matter more than simply achieving a working result.
 
-Security decisions must account for capability, risk, verification and accountability.
+**Performance.** Efficiency should be engineered through measurement, understanding and deliberate design.
 
-**03 — Correctness is non-negotiable**
-
-A feature that works once is not necessarily a reliable feature.
-
-**04 — Evidence over assumptions**
-
-Test, measure, investigate and validate. Engineering decisions should be defensible.
-
-**05 — Build for the long term**
-
-Maintainability, scalability and technical discipline should influence decisions from the beginning.
+**Evolution.** Products should be built with the flexibility to improve, expand and adapt.
 
 ---
 
 <div align="center">
 
-<sub>06 &nbsp; — &nbsp; DEVELOPMENT RECORD</sub>
+<sub>OPEN DEVELOPMENT &nbsp; / &nbsp; 006</sub>
 
-# Open-source activity.
+# Development activity.
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=darkluvslulu&show_icons=true&hide_border=true&bg_color=0D0B0E&title_color=C28D9E&icon_color=C28D9E&text_color=E9DDE5&include_all_commits=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=darkluvslulu&show_icons=true&hide_border=true&bg_color=100D10&title_color=C28D9E&icon_color=C28D9E&text_color=E8DCE2&include_all_commits=true" height="160" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darkluvslulu&layout=compact&hide_border=true&bg_color=0D0B0E&title_color=C28D9E&text_color=E9DDE5" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darkluvslulu&layout=compact&hide_border=true&bg_color=100D10&title_color=C28D9E&text_color=E8DCE2" height="160" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=darkluvslulu&hide_border=true&background=0D0B0E&ring=C28D9E&fire=C28D9E&currStreakLabel=E9DDE5&sideLabels=E9DDE5&currStreakNum=E9DDE5&sideNums=E9DDE5&dates=81747C" />
-
-<br/>
-
-<sub>ACTIVITY PROVIDED BY GITHUB & COMMUNITY SERVICES</sub>
+<sub>PUBLIC DEVELOPMENT ACTIVITY · GITHUB</sub>
 
 </div>
 
@@ -213,24 +213,16 @@ Maintainability, scalability and technical discipline should influence decisions
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0B0E&height=2&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=100D10&height=125&section=footer&text=ROZE%20GROUP&fontSize=28&fontColor=E8DCE2&fontAlignY=40&desc=A%20DIFFERENT%20WAY%20FORWARD.&descSize=10&descColor=C28D9E&descAlignY=68" width="100%" />
 
 <br/>
 
-# ROZE GROUP
-
-**A different way forward.**
+[OFFICIAL WEBSITE](https://darkluvslulu.github.io) &nbsp; · &nbsp; [GITHUB](https://github.com/darkluvslulu) &nbsp; · &nbsp; [X](https://x.com/darkluvslulu)
 
 <br/>
 
-[darkluvslulu.github.io](https://darkluvslulu.github.io)
+<sub>INDEPENDENT VENTURES · SOFTWARE · TECHNOLOGY</sub>
 
-<br/>
-
-<sub>INDEPENDENT VENTURES &nbsp; · &nbsp; SOFTWARE &nbsp; · &nbsp; TECHNOLOGY</sub>
-
-<br/><br/>
-
-<sub>© 2026 ROZE GROUP. ALL RIGHTS RESERVED.</sub>
+<sub>© 2026 ROZE GROUP</sub>
 
 </div>
