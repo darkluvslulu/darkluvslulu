@@ -1,19 +1,16 @@
  <div align="center">
 
-# `darkluvlulu`
+# ROZE GROUP
 
-### Independent Software Engineer · Security Researcher · Founder
+### Founder · Independent Software Engineer · Security Researcher
 
-*Building software. Understanding systems. Engineering security.*
+* A different way forward. *
 
-<br/>
+[![Website](https://img.shields.io/badge/ROZE_Group-rzns.dev-181825?style=for-the-badge&logo=googlechrome&logoColor=C8A9F4)](https://rzns.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-darkluvslulu-181825?style=for-the-badge&logo=github&logoColor=C8A9F4)](https://github.com/darkluvslulu)
+[![X](https://img.shields.io/badge/X-@darkluvslulu-181825?style=for-the-badge&logo=x&logoColor=C8A9F4)](https://x.com/darkluvslulu)
 
-[![GitHub](https://img.shields.io/badge/GitHub-darkluvlulu-181825?style=for-the-badge&logo=github&logoColor=C8A9F4)](https://github.com/darkluvslulu)
-[![X](https://img.shields.io/badge/X-@darkluvlulu-181825?style=for-the-badge&logo=x&logoColor=C8A9F4)](https://x.com/darkluvslulu)
-
-<br/>
-
-`INDEPENDENT DEVELOPMENT` · `CYBERSECURITY` · `SYSTEMS ENGINEERING` · `OPEN SOURCE`
+`INDEPENDENT VENTURES` · `SOFTWARE ENGINEERING` · `CYBERSECURITY` · `SYSTEMS DEVELOPMENT`
 
 </div>
 
@@ -21,40 +18,37 @@
 
 ## ✦ About
 
-I'm an independent software developer focused on building reliable, thoughtfully engineered software and exploring the security of complex systems.
+I'm the founder of **ROZE Group**, an independent venture focused on building, developing and exploring technology through independently driven projects.
 
-My interests span application architecture, endpoint security, offensive security research, performance engineering and developer tooling.
+My work spans software engineering, cybersecurity, systems architecture and digital product development.
 
-I believe good engineering goes beyond making something work. It means understanding how it works, anticipating how it can fail and building systems that remain reliable under pressure.
+ROZE Group represents a long-term vision: creating thoughtfully engineered products, exploring new opportunities and building technology with purpose.
 
-Currently developing independent software projects across productivity and cybersecurity.
+I believe meaningful innovation comes from understanding problems deeply, challenging conventional approaches and having the discipline to build things properly.
 
-- Building **LUAV** — an independent Windows antivirus and endpoint security platform.
-- Building **TEMPO** — a modern desktop calendar focused on precision, performance and reliability.
-- Exploring application security, vulnerability research and defensive engineering.
-- Interested in systems architecture, automation and performance optimisation.
+**Current areas of focus:**
+
+- Establishing and developing ROZE Group and its independent ventures.
+- Building **LUAV**, an independent Windows antivirus and endpoint security platform.
+- Building **TEMPO**, a modern desktop calendar focused on precision and reliability.
+- Exploring cybersecurity research, Windows internals and defensive engineering.
+- Developing scalable software, infrastructure and digital products.
 
 ---
 
-## 🚀 Projects
+## ◈ ROZE Group Ventures
+
+An independent collection of projects and ventures built around technology, engineering and innovation.
 
 ### 01 — LUAV
 
-**Independent Antivirus & Endpoint Security Platform**
+**Independent Antivirus & Endpoint Security**
 
-An independently developed Windows security platform focused on endpoint protection, threat detection, security research and system integrity.
+An independently developed Windows security platform focused on endpoint protection, threat detection, system integrity and security research.
 
-LUAV is being developed with an emphasis on security-first architecture, transparent engineering and responsible threat detection.
+Built around security-first architecture, responsible detection engineering and transparent development.
 
-**Core areas of development:**
-- Windows endpoint security architecture.
-- Threat detection and behavioural analysis.
-- Security telemetry and system monitoring.
-- Detection engineering and threat research.
-- Reliability, resilience and performance.
-- Open-source development and community collaboration.
-
-`C#` ` .NET` `Windows` `Endpoint Security` `Threat Detection` `Security Engineering`
+`C#` ` .NET` `Windows` `Endpoint Security` `Threat Detection`
 
 [Explore LUAV →](https://github.com/darkluvslulu/LUAV)
 
@@ -66,14 +60,7 @@ LUAV is being developed with an emphasis on security-first architecture, transpa
 
 A standalone desktop calendar designed around simplicity, precision and performance.
 
-Built with modern .NET technologies, TEMPO focuses on dependable date and time handling, persistent data integrity, responsive interactions and a carefully considered user experience.
-
-**Engineering priorities:**
-- Reliable calendar and date navigation.
-- Time-zone correctness with NodaTime.
-- SQLite persistence and database integrity.
-- Clean architecture and maintainability.
-- Automated testing and dependency security.
+Focused on dependable date and time handling, persistent data integrity, responsive interactions and a carefully considered user experience.
 
 `C#` `.NET 10` `Avalonia UI` `SQLite` `NodaTime` `MVVM`
 
@@ -81,7 +68,17 @@ Built with modern .NET technologies, TEMPO focuses on dependable date and time h
 
 ---
 
-## 🛠️ Engineering Focus
+### 03 — Future Ventures
+
+**Room to build what's next.**
+
+ROZE Group is designed to extend beyond individual software projects.
+
+Future ventures will explore new opportunities across technology, software, digital infrastructure and other areas of innovation.
+
+---
+
+## 🛠️ Engineering
 
 | Domain | Technologies & Interests |
 |---|---|
@@ -91,21 +88,22 @@ Built with modern .NET technologies, TEMPO focuses on dependable date and time h
 | Desktop Applications | Avalonia UI, MVVM |
 | Data Engineering | SQLite, persistence, data integrity |
 | Systems Engineering | Performance, reliability, diagnostics |
-| Development Tools | Git, GitHub, automation, CI/CD |
+| Development Operations | Git, GitHub, automation, CI/CD |
 
 ---
 
-## 🧠 Engineering Philosophy
+## 🧠 Philosophy
 
-- **Security by design.** Security should be considered from the beginning, not bolted on afterwards.
-- **Understand before building.** Good engineering starts with understanding the underlying system.
-- **Performance matters.** Efficient software is a product of deliberate architecture.
-- **Reliability over shortcuts.** Correctness, maintainability and testing matter.
-- **Open knowledge.** Share useful work, document decisions and contribute to the developer community.
+- **Build with purpose.** Every product should have a reason to exist.
+- **Security by design.** Responsibility begins at the architecture level.
+- **Understand before building.** Engineering requires understanding the systems beneath the surface.
+- **Reliability over shortcuts.** Quality is established through discipline, testing and iteration.
+- **Think independently.** Challenge assumptions and explore better approaches.
+- **Long-term thinking.** Build foundations that can support something bigger.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Development Activity
 
 <div align="center">
 
@@ -125,13 +123,14 @@ Built with modern .NET technologies, TEMPO focuses on dependable date and time h
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-darkluvlulu-C8A9F4?style=flat-square&logo=github)](https://github.com/darkluvslulu)
-[![X](https://img.shields.io/badge/X-@darkluvlulu-C8A9F4?style=flat-square&logo=x)](https://x.com/darkluvslulu)
+[![Website](https://img.shields.io/badge/ROZE_Group-rzns.dev-C8A9F4?style=flat-square)](https://rzns.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-darkluvslulu-C8A9F4?style=flat-square&logo=github)](https://github.com/darkluvslulu)
+[![X](https://img.shields.io/badge/X-@darkluvslulu-C8A9F4?style=flat-square&logo=x)](https://x.com/darkluvslulu)
 
 <br/><br/>
 
-*Somewhere between curiosity and creation.*
+*A different way forward.*
 
-**darkluvlulu** © 2026
+**ROZE GROUP** © 2026
 
 </div>
